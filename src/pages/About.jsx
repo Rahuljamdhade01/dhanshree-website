@@ -17,7 +17,7 @@ export default function About(){
         </div>
       </div>
 
-      <div className="mt-8">
+      {/* <div className="mt-8">
         <h4 className="text-xl font-semibold">Leadership</h4>
         <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="text-center p-4 bg-white rounded-lg shadow">
@@ -36,7 +36,7 @@ export default function About(){
             <div className="text-sm text-gray-500">Head of Design</div>
           </div>
         </div>
-      </div>
+      </div> */}
     </motion.section>
   )
 }

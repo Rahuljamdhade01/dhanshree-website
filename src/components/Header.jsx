@@ -30,9 +30,7 @@ export default function Header() {
                Dhanashree Technologies
            
             </div>
-            <div className="text-xs text-gray-100">
-               JJ Software Co.
-            </div>
+            
           </div>
         </div>
 
@@ -43,12 +41,13 @@ export default function Header() {
           <Nav to="/services">Services</Nav>
           <Nav to="/careers">Careers</Nav>
           <Nav to="/contact">Contact</Nav>
-          <a
+          <Nav to="/login">Login</Nav>
+          {/* <a
             href="#"
             className="ml-4 inline-flex items-center gap-2 px-4 py-2 bg-white text-blue-600 font-medium rounded-md text-sm shadow hover:bg-gray-100 transition"
           >
           
-          </a>
+          </a> */}
         </nav>
       </div>
     </header>

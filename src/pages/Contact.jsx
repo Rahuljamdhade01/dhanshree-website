@@ -35,7 +35,7 @@ export default function Contact(){
             <textarea required value={form.message} onChange={e=>setForm({...form, message:e.target.value})} rows={6} className="mt-1 w-full border rounded-md p-2" />
           </div>
           <div>
-            <button type="submit" className="px-4 py-2 bg-accent text-white rounded-md">Send Message</button>
+            <button type="submit" className="px-4 py-2 bg-white text-black  rounded-md">Send Message</button>
           </div>
         </form>
       )}

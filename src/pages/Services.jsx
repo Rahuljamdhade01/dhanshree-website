@@ -16,7 +16,9 @@ export default function Services(){
       <p className="text-gray-600 mt-2">We offer end-to-end product development services.</p>
       <div className="mt-6 grid md:grid-cols-3 gap-6">
         <ServiceCard title="Product Design" desc="UX research, UI design, prototyping." />
-        <ServiceCard title="Web & Mobile Apps" desc="React, React Native, Next.js, performance-first apps." />
+        <ServiceCard title="Website Design And Devlopment" desc="React, React Native, Next.js, performance-first apps." />
+        <ServiceCard title=" Mobile Apps" desc="Android Java" />
+        <ServiceCard title=" Database Manegment" desc="MongoDB ,SQL ,MYSql" />
         <ServiceCard title="Cloud & DevOps" desc="AWS architecture, CI/CD pipelines, containerization." />
       </div>
 
